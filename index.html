@@ -1,1 +1,504 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Silver Life｜銀髮生活資訊網</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#faf6ef;color:#483b38;font:18px/1.8 system-ui,sans-serif}header,main,footer{max-width:1150px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}nav{display:flex;gap:18px;flex-wrap:wrap}a{color:#804752;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #804752;outline-offset:4px}.brand{font-size:25px;font-weight:800}.hero{background:#f1ded9;border-radius:32px;padding:clamp(26px,6vw,76px);margin-bottom:40px}h1{font-size:clamp(36px,6vw,64px);line-height:1.2;margin:12px 0}h2{font-size:30px}h3{margin:0;font-size:25px}.eyebrow{letter-spacing:3px;color:#804752;font-size:15px;font-weight:bold}.button,button{display:inline-block;background:#854e59;color:white;padding:12px 22px;border:0;border-radius:14px;font:inherit;cursor:pointer}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}.card{background:#fffdf9;border:1px solid #e8d9d0;border-radius:24px;padding:26px}.icon{font-size:38px}details{margin-top:14px}summary{cursor:pointer;color:#804752;font-weight:bold}section{margin:40px 0}input{font:inherit;padding:12px;border:1px solid #bca7a0;border-radius:12px;width:min(100%,480px);background:white}footer{border-top:1px solid #e8d9d0;font-size:15px}.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.large{font-size:22px}.notice{background:#f3e6d7;padding:24px;border-radius:20px} [hidden]{display:none!important}</style></head><body><header><a class="brand" href="#">✿ Silver Life</a><nav aria-label="主選單"><a href="#topics">產業專區</a><a href="#expo">展覽公告</a><a href="#about">關於我們</a></nav><button id="size" aria-pressed="false">放大文字</button></header><main><div class="hero"><div class="eyebrow">SILVER LIFE · 銀髮友善生活</div><h1>讓每一天，<br>都活得更自在。</h1><p>認識銀髮照護與科技，探索輔具、長期照護、遠距醫療及智慧醫療的生活應用。</p><a class="button" href="#topics">探索四大專區</a></div><section id="topics"><h2>探索銀髮產業</h2><div class="tools"><label for="search">搜尋資訊</label><input id="search" type="search" placeholder="例如：輪椅、日照、血壓"><span id="count" aria-live="polite">共 4 個專區</span></div><div class="grid" style="margin-top:20px"><article class="card"><div class="icon" aria-hidden="true">🦽</div><h3>輔具</h3><p>透過合適的輔助設備，支持行動與日常生活自主性。</p><details><summary>了解更多</summary><p>行動輔具：輪椅、助行器、拐杖。生活輔具：沐浴椅、防滑用品、取物器。選擇時應考量使用者能力、居家環境及專業評估。</p></details></article><article class="card"><div class="icon" aria-hidden="true">🤍</div><h3>長期照護</h3><p>認識居家照護、日間照顧及家庭照顧者支持服務。</p><details><summary>了解更多</summary><p>居家服務可協助日常生活；日間照顧提供白天照護與活動；喘息服務支持家庭照顧者。台灣可透過長照服務專線 1966 諮詢。</p></details></article><article class="card"><div class="icon" aria-hidden="true">📱</div><h3>遠距醫療</h3><p>利用通訊科技，支持遠端健康追蹤與醫療服務。</p><details><summary>了解更多</summary><p>例如遠距視訊諮詢、居家血壓紀錄與健康監測。實際適用情況由醫療機構評估，不能取代所有面對面診療。</p></details></article><article class="card"><div class="icon" aria-hidden="true">💡</div><h3>智慧醫療</h3><p>探索感測設備、數位紀錄及智慧照護的應用。</p><details><summary>了解更多</summary><p>例如跌倒偵測、穿戴式裝置、電子健康紀錄與照護管理系統。使用時應重視個人資料保護及設備準確性。</p></details></article></div></section><section id="expo" class="notice"><div class="eyebrow">EVENTS & EXHIBITIONS</div><h2>銀髮產業展覽公告</h2><p>探索國內外輔具、長照、遠距醫療及智慧醫療相關展覽。</p><a class="button" href="https://y-0906.github.io/healthcare-expo-hub/" target="_blank" rel="noopener noreferrer">前往展覽公告網站 ↗</a><p><small>展覽資訊由獨立網站提供，實際展期以主辦單位公告為準。</small></p></section><section id="about"><h2>關於 Silver Life</h2><p>本網站為銀髮產業資訊展示專題，透過易讀、易操作的網頁，協助使用者認識銀髮生活與照護科技。本站提供一般資訊，不替代專業醫療或照護評估。</p></section></main><footer>Silver Life｜銀髮生活資訊網 · 學生專題</footer><script>const input=document.querySelector('#search'),cards=[...document.querySelectorAll('.card')];input.addEventListener('input',()=>{let n=0;cards.forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(input.value.trim().toLowerCase());if(!c.hidden)n++});document.querySelector('#count').textContent=`共 ${n} 個專區`});document.querySelector('#size').onclick=function(){let on=document.body.classList.toggle('large');this.setAttribute('aria-pressed',on);this.textContent=on?'恢復文字':'放大文字'};</script></body></html>
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>活化機+寶貝機資料管理系統</title>
+
+<script>
+document.documentElement.style.visibility = "hidden";
+</script>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, "Microsoft JhengHei", sans-serif;
+  background: #eef8f6;
+  color: #263b39;
+}
+
+header {
+  background: #27b5a6;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+
+header h1 { font-size: 24px; }
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px #00000010;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #159b8e;
+}
+
+.case-link, button {
+  display: inline-block;
+  background: #27b5a6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.case-link:hover, button:hover {
+  background: #168b7e;
+}
+
+.status {
+  color: #187b60;
+  min-height: 22px;
+}
+
+.error {
+  color: #b42318;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* 個案測試覆蓋率圓環圖 */
+
+.coverage-chart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.coverage-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+
+  background: conic-gradient(
+    #27b5a6 0%,
+    #e2eeeb 0%
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.coverage-circle span {
+  width: 135px;
+  height: 135px;
+
+  background: white;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 32px;
+  font-weight: bold;
+  color: #159b8e;
+}
+@media(max-width:600px) {
+  main { margin: 12px auto; padding: 12px; }
+  .card { padding: 18px; }
+  header h1 { font-size: 21px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💚 活化機＋寶貝機資料管理系統</h1>
+  <p>長者健康管理｜活化機與寶貝機訓練資料整合平台</p>
+</header>
+
+<main>
+  <h2>健康管理儀表板</h2>
+
+  <p id="status" class="status" role="status">
+    正在驗證身分及載入統計資料...
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>個案總數</h3>
+      <div class="number" id="totalResidents">--</div>
+    </div>
+
+    <div class="card">
+      <h3>訓練紀錄總次數</h3>
+      <div class="number" id="totalRecords">--</div>
+    </div>
+
+
+    <div class="card">
+      <h3>待處理異常</h3>
+      <div class="number" id="abnormalCount">--</div>
+      <small>尚未設定異常判斷規則</small>
+    </div>
+
+  </div>
+
+  <!-- 個案測試覆蓋率統計 -->
+<div class="card">
+
+  <h2>📊 個案測試覆蓋率</h2>
+
+  <p>寶貝機長者健康測試完成情況</p>
+
+  <div class="grid">
+
+    <div>
+      <h3>👵 個案總數</h3>
+      <div class="number" id="coverageTotal">--</div>
+    </div>
+
+    <div>
+      <h3>✅ 已完成測試</h3>
+      <div class="number" id="testedCount">--</div>
+    </div>
+
+    <div>
+      <h3>⏳ 尚未測試</h3>
+      <div class="number" id="untestedCount">--</div>
+    </div>
+
+  </div>
+
+  <h3>📈 測試覆蓋率</h3>
+
+  <div class="coverage-chart">
+    <div class="coverage-circle" id="coverageCircle">
+      <span id="coveragePercent">--%</span>
+    </div>
+  </div>
+
+  <p id="coverageStatus">
+    等待載入測試資料...
+  </p>
+
+</div>
+  <div class="card">
+    <h2>個案資料管理</h2>
+    <p>建立長者資料、查詢及管理個案。</p>
+    <a href="cases.html" class="case-link">
+      進入個案管理
+    </a>
+  </div>
+
+  <div class="card">
+  <h2>💚 活化機訓練紀錄</h2>
+  <p>管理活化機的伸展訓練、功能肌力、
+     體能挑戰、協調節律及 i GO 紀錄。</p>
+
+  <a href="records.html" class="case-link">
+    進入活化機訓練紀錄
+  </a>
+</div>
+
+<div class="card">
+  <h2>💙 寶貝機訓練紀錄</h2>
+  <p>管理寶貝機的訓練數據及測量紀錄。</p>
+
+  <a href="baby-records.html" class="case-link">
+    進入寶貝機訓練紀錄
+  </a>
+</div>
+
+  <div class="card">
+    <div class="card">
+  <h2>📊 團體健康統計分析</h2>
+
+  <p>
+    查看全體長者的健康量測數據、
+    個案覆蓋率及團體健康統計圖表。
+  </p>
+
+  <a href="group-stats.html" class="case-link">
+    進入團體健康統計
+  </a>
+</div>
+    <h2>系統操作</h2>
+    <div class="actions">
+      <button id="refreshBtn" type="button">
+        重新整理統計
+      </button>
+      <button id="logoutBtn" type="button">
+        登出系統
+      </button>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="supabase-config.js"></script>
+
+<script>
+"use strict";
+
+const client = window.supabaseClient;
+const $ = id => document.getElementById(id);
+
+let authorized = false;
+
+async function loadDashboard() {
+  if (!authorized || !client) return;
+
+  $("status").textContent = "正在讀取統計資料...";
+  $("status").className = "status";
+
+  $("totalResidents").textContent = "--";
+  $("totalRecords").textContent = "--";
+
+  const results = await Promise.allSettled([
+    client.from("residents")
+      .select("*", { count: "exact", head: true }),
+
+    client.from("care_records")
+      .select("*", { count: "exact", head: true })
+  ]);
+
+  let hasError = false;
+
+  const elements = ["totalResidents", "totalRecords"];
+
+  results.forEach((result, index) => {
+    if (result.status === "rejected") {
+      console.error("統計讀取失敗", result.reason);
+      hasError = true;
+      return;
+    }
+
+    const { count, error } = result.value;
+
+    if (error || count === null) {
+      console.error("統計資料錯誤", error);
+      hasError = true;
+      return;
+    }
+
+    $(elements[index]).textContent = count;
+  });
+
+  if (hasError) {
+    $("status").textContent =
+      "部分統計載入失敗，請確認資料庫權限與網路。";
+    $("status").className = "status error";
+  } else {
+    $("status").textContent =
+      "✅ Supabase 統計資料載入成功";
+  }
+  // 同步更新寶貝機測試覆蓋率
+  await loadCoverage();
+}
+
+// 讀取資料表所有資料，避免只取得前 1000 筆
+async function fetchAllRows(table, columns) {
+  const pageSize = 500;
+  let allRows = [];
+
+  for (let start = 0; ; start += pageSize) {
+    const { data, error } = await client
+      .from(table)
+      .select(columns)
+      .order("id", { ascending: true })
+      .range(start, start + pageSize - 1);
+
+    if (error) throw error;
+
+    const rows = data || [];
+    allRows.push(...rows);
+
+    if (rows.length < pageSize) break;
+  }
+
+  return allRows;
+}
+
+// 計算寶貝機個案測試覆蓋率
+async function loadCoverage() {
+
+  if (!authorized || !client) return;
+
+  const status = $("coverageStatus");
+
+  status.textContent = "正在載入測試資料...";
+
+  try {
+
+    // 讀取所有長者
+    const residents = await fetchAllRows(
+      "residents",
+      "id"
+    );
+
+    // 讀取寶貝機測試紀錄
+    const measurements = await fetchAllRows(
+      "baby_measurements",
+      "resident_id"
+    );
+
+    // 個案總數
+    const total = residents.length;
+
+    // 建立有效個案 ID 清單
+    const residentIds = new Set(
+      residents.map(r => String(r.id))
+    );
+
+    // 排除重複測試及無效個案
+    const testedIds = new Set(
+      measurements
+        .filter(m =>
+          m.resident_id != null &&
+          residentIds.has(String(m.resident_id))
+        )
+        .map(m => String(m.resident_id))
+    );
+
+    // 已測試人數
+    const tested = testedIds.size;
+
+    // 尚未測試人數
+    const untested = total - tested;
+
+    // 覆蓋率
+    const percent = total > 0
+      ? Math.round((tested / total) * 100)
+      : 0;
+
+    // 更新畫面
+    $("coverageTotal").textContent = total;
+
+    $("testedCount").textContent = tested;
+
+    $("untestedCount").textContent = untested;
+
+    $("coveragePercent").textContent =
+      percent + "%";
+
+    // 更新圓環圖
+    $("coverageCircle").style.background =
+      `conic-gradient(
+        #27b5a6 0% ${percent}%,
+        #e2eeeb ${percent}% 100%
+      )`;
+
+    status.textContent = total === 0
+      ? "目前尚無個案資料"
+      : "✅ 寶貝機測試覆蓋率統計完成";
+
+    status.className = "status";
+
+  } catch (error) {
+
+    console.error("覆蓋率統計失敗", error);
+
+    status.textContent =
+      "❌ 覆蓋率載入失敗：" + error.message;
+
+    status.className = "status error";
+  }
+}
+async function initializeDashboard() {
+  if (!client) {
+    throw new Error("Supabase 尚未初始化");
+  }
+
+  const { data: authData, error: authError } =
+    await client.auth.getUser();
+
+  if (authError || !authData?.user) {
+    location.replace("login.html");
+    return;
+  }
+
+  const { data: profile, error: profileError } =
+    await client.from("staff_profiles")
+      .select("role")
+      .eq("id", authData.user.id)
+      .single();
+
+  if (profileError) {
+    throw new Error(
+      "無法確認管理員權限：" + profileError.message
+    );
+  }
+
+  if (profile?.role !== "admin") {
+    await client.auth.signOut();
+    location.replace("login.html");
+    return;
+  }
+
+  authorized = true;
+  document.documentElement.style.visibility = "visible";
+
+  await loadDashboard();
+}
+
+$("refreshBtn").addEventListener("click", loadDashboard);
+
+$("logoutBtn").addEventListener("click", async () => {
+  if (!client) return;
+
+  $("logoutBtn").disabled = true;
+
+  try {
+    const { error } = await client.auth.signOut();
+    if (error) throw error;
+    location.replace("login.html");
+  } catch (error) {
+    $("status").textContent = "登出失敗：" + error.message;
+    $("status").className = "status error";
+    $("logoutBtn").disabled = false;
+  }
+});
+
+initializeDashboard().catch(error => {
+  console.error("首頁初始化失敗", error);
+  document.documentElement.style.visibility = "visible";
+  document.querySelector("main").hidden = true;
+
+  const message = document.createElement("p");
+  message.className = "error";
+  message.style.padding = "20px";
+  message.textContent =
+    "系統初始化失敗：" + error.message;
+
+  document.body.appendChild(message);
+});
+</script>
+
+</body>
+</html>
